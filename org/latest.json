@@ -1,11 +1,11 @@
 {
-  "version": "v0.7.4",
-  "notes": "Bản tối ưu trước khi đưa vào dùng: không đổi chức năng so với 0.7.3.\n\n- Máy chủ nhanh hơn: các quy tắc phân quyền của bình luận, theo dõi việc, ghi giờ, mẫu kế hoạch và thông báo đã đọc chỉ tính một lần mỗi truy vấn thay vì từng dòng; thêm chỉ mục cho các bảng liên kết cha - con.\n- Bộ cài nhẹ hơn: ảnh nền Lounge 1,5 MB còn 152 KB, logo 254 KB còn 30 KB; không còn đóng gói tệp SQL, sổ tay vận hành và tài liệu nội bộ vào app.\n- Gỡ mã máy chủ Python cũ của Ciel (Ciel đã chạy trên Supabase từ 0.6.0) và mã giao diện không còn dùng.",
-  "pub_date": "2026-11-23T01:46:08Z",
+  "version": "v0.7.5",
+  "notes": "Bản vá: sửa đồng bộ Google Calendar và sao lưu tự động.\n\n- Sửa nút \"Đồng bộ ngay\" của Google Calendar báo \"Bad Request\" và không đồng bộ được gì khi lịch có nhiều sự kiện (vài trăm trở lên). Nay app chia nhỏ yêu cầu gửi lên máy chủ, đồng bộ chạy hết một lượt.\n- Sửa sao lưu tự động bỏ sót 7 bảng (thành viên đơn vị, kỹ năng, người dự họp, xác nhận đã đọc tài liệu, điều lệ dự án, chấm điểm đề xuất, phạm vi giả định). Bản sao lưu từ nay có đủ các bảng này.",
+  "pub_date": "2026-12-09T05:17:04Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWRLbXJKUTdCUVhjaC9Xbi84Z1htNis4a3BiNHNBZkJPbGdXY2dTY1BJbmRWMzhJUnh2TEtKOENzMFhYREVycmkvd0ZXS1pabzZuT2g4RU1UZGZ4ZHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk4MjMwCWZpbGU6V29ya0h1Yi1PUkdfMC43LjRfeDY0LXNldHVwLmV4ZQpxMjdKUTBYanJzOEY3ZE4vRlZyWTlYcm1LU2wyRHB3K3VJUVMzS1Rpb3lJcHFQRkN6WnRCQmhzS3hxV1JlOHhld3NrSnpVTHh3Ump1OXc2d2dTTFBEZz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.7.4_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVdDUUhKSEFWbWl0NFBOTHprdlNQdSs3aUJ2RjNzeTFiL1NyOGlEMHp3WC80N3hGUEwzS0JidDdIVGZoYjlrTmJETTdpbVFkYmYwZlhKWGp6bmRreGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyODE0CWZpbGU6V29ya0h1Yi1PUkdfMC43LjVfeDY0LXNldHVwLmV4ZQpVT1UwTThNdUFSVkFqRGRjY01WcjNkMXBUdWtBZS9IZ3B5b1NMcEFqNU5EQWpTY0t1L3pGbytZKzMrVzAwUnJhZEFpTUdjRFlRdnowVk9URmNlaGZCdz09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.7.5_x64-setup.exe"
     }
   }
 }
