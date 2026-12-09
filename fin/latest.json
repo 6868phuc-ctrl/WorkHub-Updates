@@ -1,11 +1,11 @@
 {
-  "version": "v0.3.5",
-  "notes": "Bản tối ưu trước khi đưa vào dùng: không đổi chức năng so với 0.3.4.\n\n- Máy chủ nhanh hơn: các quy tắc phân quyền của bình luận, theo dõi việc, ghi giờ, mẫu kế hoạch và thông báo đã đọc chỉ tính một lần mỗi truy vấn thay vì từng dòng; thêm chỉ mục cho các bảng liên kết cha - con.\n- Bộ cài gọn và sạch hơn: chỉ đóng gói đúng tệp của app (không còn tệp kiểm thử, bản nháp hay tài liệu nội bộ lọt vào).\n- Dọn mã và giao diện không còn dùng; gỡ hàm thử nghiệm cũ trên máy chủ.\n- Hướng dẫn sử dụng nâng số phiên bản lên 0.3.5.",
-  "pub_date": "2026-11-23T01:45:17Z",
+  "version": "v0.3.6",
+  "notes": "Bản vá: sửa đồng bộ Google Calendar và sao lưu tự động.\n\n- Sửa nút \"Đồng bộ ngay\" của Google Calendar báo \"Bad Request\" và không đồng bộ được gì khi lịch có nhiều sự kiện (vài trăm trở lên). Nay app chia nhỏ yêu cầu gửi lên máy chủ, đồng bộ chạy hết một lượt.\n- Sửa sao lưu tự động bỏ sót 3 bảng của Sổ Căn Cứ (liên kết căn cứ, giả định, dự báo). Bản sao lưu từ nay có đủ các bảng này.",
+  "pub_date": "2026-12-09T05:16:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVZzcEtrSjk5c3dybGFUT2pXazJOVWRidm1XNERUMTU1MFBlVUdmZi9Xb2piL2dUd3JCMzd4R1BSS1ZLY2F1WTZuZzJma1o5UnRDdG0vdjBkMzVTTFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Mzk3OTc5CWZpbGU6V29ya0h1Yi1GaW5fMC4zLjVfeDY0LXNldHVwLmV4ZQpEZldvN21ONGw2SjRRSmV5ZzNsaW4yblErNCs4UWJUNUk0Y3FZMjBFWjJZbWF4eGd4d1lhWWIrODIrYUlESXQxNjZpTXlaVjZGV2E4MktUaXhKZ1JEZz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.3.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWVoUW9oamZGOTlVeTZnMDdEa2RUd2k1bjMrd1JqQUNkbkZhNXRNNWZkQjZoQjVDODFZcFpPbmFKaitlNVhwZ2ZaUC9PZnJSd2hBNXZoN3lKZmxRc2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyMTQwCWZpbGU6V29ya0h1Yi1GaW5fMC4zLjZfeDY0LXNldHVwLmV4ZQpHM2o5QUJSVkhJSTdVYVEyL1QwN0RQcTFidGpwa2JyekNUZGttb3hsTVI2cnBXOGxqTUhYVEtJNGptSWNUK2hxN0FTbTBQczhqUTJKdmNWWEtwQ1FCQT09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.3.6_x64-setup.exe"
     }
   }
 }
