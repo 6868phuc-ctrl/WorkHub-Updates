@@ -1,11 +1,11 @@
 {
-  "version": "v0.7.5",
-  "notes": "Bản vá: sửa đồng bộ Google Calendar và sao lưu tự động.\n\n- Sửa nút \"Đồng bộ ngay\" của Google Calendar báo \"Bad Request\" và không đồng bộ được gì khi lịch có nhiều sự kiện (vài trăm trở lên). Nay app chia nhỏ yêu cầu gửi lên máy chủ, đồng bộ chạy hết một lượt.\n- Sửa sao lưu tự động bỏ sót 7 bảng (thành viên đơn vị, kỹ năng, người dự họp, xác nhận đã đọc tài liệu, điều lệ dự án, chấm điểm đề xuất, phạm vi giả định). Bản sao lưu từ nay có đủ các bảng này.",
-  "pub_date": "2026-12-09T05:17:04Z",
+  "version": "v0.8.0",
+  "notes": "Bản này chuẩn bị cho việc chuyển sang máy chủ riêng của công ty và tích hợp Nextcloud.\n\n- Chọn máy chủ ngay ở màn đăng nhập (dòng \"Máy chủ: …\", nút Đổi): nhập địa chỉ và khoá công khai, bấm Kiểm tra kết nối rồi Lưu và tải lại. Không đổi gì thì app vẫn dùng máy chủ hiện tại như trước.\n- Nextcloud (chỉ hiện khi công ty đã có Nextcloud hoặc khi đang thử máy chủ riêng):\n  - Tích hợp > Nextcloud: kết nối một lần trên mỗi máy bằng trang đăng nhập của chính Nextcloud; mật khẩu không đi qua WorkHub, máy chỉ giữ một mật khẩu ứng dụng (lưu trong Trình quản lý thông tin xác thực của Windows, thu hồi được bất cứ lúc nào).\n  - Không Gian Riêng > tab Nextcloud: duyệt, tìm, tải lên, tải về, tạo thư mục, đổi tên, xoá (vào thùng rác Nextcloud), sao chép liên kết chia sẻ; mất mạng vẫn xem được danh sách đã lưu.\n  - Trò Chuyện > Nextcloud Talk: danh sách cuộc trò chuyện, tin nhắn tự hiện, gửi tin; Họp ngay tạo phòng họp có link mời và mở cuộc gọi trong cửa sổ riêng.\n  - Thông báo của Windows khi có tin riêng, khi bị nhắc tên, hoặc khi cuộc gọi bắt đầu; chọn mức thông báo trong Tích hợp > Nextcloud.\n- Trung tâm kết nối Google: chuẩn bị đồng bộ Lịch Google chạy trên máy chủ (tự chạy cả khi tắt app). Chỉ bật sau khi quản trị cấu hình máy chủ; tới lúc đó Lịch Google vẫn đồng bộ như trước.\n- Sửa lỗi lịch chính của Google bị kéo về hai lần.",
+  "pub_date": "2026-12-10T04:21:30Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVdDUUhKSEFWbWl0NFBOTHprdlNQdSs3aUJ2RjNzeTFiL1NyOGlEMHp3WC80N3hGUEwzS0JidDdIVGZoYjlrTmJETTdpbVFkYmYwZlhKWGp6bmRreGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzkyODE0CWZpbGU6V29ya0h1Yi1PUkdfMC43LjVfeDY0LXNldHVwLmV4ZQpVT1UwTThNdUFSVkFqRGRjY01WcjNkMXBUdWtBZS9IZ3B5b1NMcEFqNU5EQWpTY0t1L3pGbytZKzMrVzAwUnJhZEFpTUdjRFlRdnowVk9URmNlaGZCdz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.7.5_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWV0Qkhyd1ZkNFY3NXI4QkRBdERwQmU3STJEZFljdTBQN0xReFVNaFg0ZWp1bThoNlBlS3lIdHh0aDJBY3Y5WHNwMSsvenRiN0pzdy9QaTBta3h2aHdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc2NDUyCWZpbGU6V29ya0h1Yi1PUkdfMC44LjBfeDY0LXNldHVwLmV4ZQovU0dxWTBGZzNPazBJQXRGVStDcjV5M2hqRzE4bWE2RkNUWEZnR1E4NWpzVmJ0SHpnck40b00rdFc1QU5ZT0E4S1d3TkI1N2dMdE1YaU9FWkExUldEQT09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.8.0_x64-setup.exe"
     }
   }
 }
