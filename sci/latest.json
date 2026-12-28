@@ -1,11 +1,11 @@
 {
-  "version": "v0.11.0",
-  "notes": "Bản này chuẩn bị cho việc chuyển sang máy chủ riêng của công ty và tích hợp Nextcloud.\n\n- Chọn máy chủ ngay ở màn đăng nhập (dòng \"Máy chủ: …\", nút Đổi): nhập địa chỉ và khoá công khai, bấm Kiểm tra kết nối rồi Lưu và tải lại. Không đổi gì thì app vẫn dùng máy chủ hiện tại như trước.\n- Nextcloud (chỉ hiện khi công ty đã có Nextcloud hoặc khi đang thử máy chủ riêng):\n  - Tích hợp > Nextcloud: kết nối một lần trên mỗi máy bằng trang đăng nhập của chính Nextcloud; mật khẩu không đi qua WorkHub, máy chỉ giữ một mật khẩu ứng dụng (lưu trong Trình quản lý thông tin xác thực của Windows, thu hồi được bất cứ lúc nào).\n  - Không Gian Riêng > tab Nextcloud: duyệt, tìm, tải lên, tải về, tạo thư mục, đổi tên, xoá (vào thùng rác Nextcloud), sao chép liên kết chia sẻ; mất mạng vẫn xem được danh sách đã lưu.\n  - Trò Chuyện > Nextcloud Talk: danh sách cuộc trò chuyện, tin nhắn tự hiện, gửi tin; Họp ngay tạo phòng họp có link mời và mở cuộc gọi trong cửa sổ riêng.\n  - Thông báo của Windows khi có tin riêng, khi bị nhắc tên, hoặc khi cuộc gọi bắt đầu; chọn mức thông báo trong Tích hợp > Nextcloud.\n- Trung tâm kết nối Google: chuẩn bị đồng bộ Lịch Google chạy trên máy chủ (tự chạy cả khi tắt app). Chỉ bật sau khi quản trị cấu hình máy chủ; tới lúc đó Lịch Google vẫn đồng bộ như trước.\n- Sửa lỗi lịch chính của Google bị kéo về hai lần.",
-  "pub_date": "2026-12-10T04:19:05Z",
+  "version": "v0.12.0",
+  "notes": "## WorkHub Sci 0.12.0\n\n**Chuẩn Dự Án WorkHub (đợt 4–7):**\n- **Chi phí và nguồn lực:** ngân sách, chi phí thực tế theo giờ công và đơn giá, năng lực từng người, danh mục dự án.\n- **Mẫu dự án theo từng app** và liên kết dự án với Tài trợ, Công bố (Sci).\n- **Sprint:** điểm công việc, vận tốc, burndown, biểu đồ luồng tích luỹ, giới hạn việc đang làm (WIP) trên Kanban; thẻ Sprint mới trong Quản trị dự án.\n- Danh sách dự án và việc không còn bị cắt ở 1.000 dòng; đã kiểm với 350 dự án, hơn 3.100 việc.\n- Cần áp SQL v13–v15 ở máy chủ (đã áp trên máy chủ đang dùng).\n\nHướng dẫn sử dụng cập nhật kèm theo.",
+  "pub_date": "2026-12-28T07:04:25Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVpjOEgwR2Zvc0MrdjVVRkJNNGZsa1hCc3lpZVBwYUFrWThFTDgyTnJ2cnRCdCtuYS8yYWJNdEtTVU0zTWlSNjhSd05kakxsN2t6L3d2ZXJkODNpUUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODc2Mjg3CWZpbGU6V29ya0h1Yi1TY2lfMC4xMS4wX3g2NC1zZXR1cC5leGUKYkZ6WjRTLzFWL1dDVWZ1Vk01K1FOb2tST3k5bXIzODNHeVZrRkUzeUlTNUNGYVFGRnRhQlp6a2QzRXhuTDJsd1I4bGo0cFRzeTkwQStpZVUrUWpSQ0E9PQo=",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.11.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWFMZ0s0U0xnbDRWaHAyMmpxdGNEK2lZZXkxaFlNRFg4ekkxVXRSTXlLKyt4THk5TDJDcHZCTlFSMHJWclNidUVZems4czRYd1R4V1lYb1N1MUl6NEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwODU1CWZpbGU6V29ya0h1Yi1TY2lfMC4xMi4wX3g2NC1zZXR1cC5leGUKbHJsQVMrclFwaUpHMUxoRHBkWUtrWnFYT1NpaE1HSzhrSktudjY5c3habXhJaTljOUFWaXhLVDBpWVNTRW4wclBzbnpwYVI2MHFQbC94ZlZMQndBRGc9PQo=",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.12.0_x64-setup.exe"
     }
   }
 }
