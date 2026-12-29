@@ -1,11 +1,11 @@
 {
-  "version": "v0.9.0",
-  "notes": "## WorkHub ORG 0.9.0\n\n**Chuẩn Dự Án WorkHub (đợt 4–7):**\n- **Chi phí và nguồn lực:** ngân sách, chi phí thực tế theo giờ công và đơn giá, năng lực từng người, danh mục dự án.\n- **Mẫu dự án theo từng app** và liên kết dự án với Tài trợ, Công bố (Sci).\n- **Sprint:** điểm công việc, vận tốc, burndown, biểu đồ luồng tích luỹ, giới hạn việc đang làm (WIP) trên Kanban; thẻ Sprint mới trong Quản trị dự án.\n- Danh sách dự án và việc không còn bị cắt ở 1.000 dòng; đã kiểm với 350 dự án, hơn 3.100 việc.\n- Cần áp SQL v13–v15 ở máy chủ (đã áp trên máy chủ đang dùng).\n\nHướng dẫn sử dụng cập nhật kèm theo.",
-  "pub_date": "2026-12-28T07:05:03Z",
+  "version": "v0.9.1",
+  "notes": "## WorkHub ORG 0.9.1\n\n**Sửa lỗi Lịch Google** (đồng bộ chưa kéo được sự kiện mới từ Google):\n- Kéo sự kiện mới từ Google về đã chạy được. Hai người cùng được mời một cuộc họp thì mỗi người có bản riêng.\n- Chuỗi sự kiện lặp tạo trong WorkHub không còn bị xoá nhầm.\n- Cuộc họp dời ra ngoài khoảng đồng bộ không còn bị xoá bên Google.\n- Khôi phục sự kiện từ thùng rác thì bên Google hiện lại.\n\n**Ghi lỗi tự động:** lỗi của app được ghi lại (đã lọc email, khoá, nội dung riêng) để sửa. Người quản trị xem ở menu tài khoản, mục \"Lỗi ứng dụng\".\n\nNên cập nhật trước khi dùng lại đồng bộ Lịch Google.",
+  "pub_date": "2026-12-29T00:35:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWZOTS9NVnpvZjBqeTJCZXE2T3kzbXpiRThxQ1loTjlUVFZGM2ZpbXJVQVRMQTNYTk9EQ1ZxVU1RL1pkQkFwbGRPaEw3dTZOZkZaNHpEUWlnSEtseEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQxMjY4CWZpbGU6V29ya0h1Yi1PUkdfMC45LjBfeDY0LXNldHVwLmV4ZQptTWQwTWtGSzNGNTYxRFNtUkxucGxHNG00aUhwNUxvVFl4bFNWTC9HTEJNMUVFcnpVRk54ak1kTzhmNlpUTWFnK05JenBJR0hpUGpWOGgvelMyZlREdz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.9.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cWZsV2REUldCQ3d4RHVkQ1hnTXlCdU5rZEFlSTNMcjNsem1XZGFPTXdNeTd4TXl4UGQwTnNXa3BoV2FmcUJFZi90anlaUlcvY01YOU5ZRDl6M3pGc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0Mzk2CWZpbGU6V29ya0h1Yi1PUkdfMC45LjFfeDY0LXNldHVwLmV4ZQo2QWdLTTk2bXk2RGtoZ2pMUlhqNk5WR3pvenRiejkxS1JtQXlkQWtaSEtkUnV1d3A4VlF5OHhYYmtiWmNSeDE3RkgwcHB4V0h4OUZCdTI4MlEvY1REQT09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.9.1_x64-setup.exe"
     }
   }
 }
