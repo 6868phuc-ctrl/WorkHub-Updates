@@ -1,11 +1,11 @@
 {
-  "version": "v0.5.0",
-  "notes": "## WorkHub Fin 0.5.0\n\n**Chuẩn Dự Án WorkHub (đợt 4–7):**\n- **Chi phí và nguồn lực:** ngân sách, chi phí thực tế theo giờ công và đơn giá, năng lực từng người, danh mục dự án.\n- **Mẫu dự án theo từng app** và liên kết dự án với Tài trợ, Công bố (Sci).\n- **Sprint:** điểm công việc, vận tốc, burndown, biểu đồ luồng tích luỹ, giới hạn việc đang làm (WIP) trên Kanban; thẻ Sprint mới trong Quản trị dự án.\n- Danh sách dự án và việc không còn bị cắt ở 1.000 dòng; đã kiểm với 350 dự án, hơn 3.100 việc.\n- Cần áp SQL v13–v15 ở máy chủ (đã áp trên máy chủ đang dùng).\n\nHướng dẫn sử dụng cập nhật kèm theo.",
-  "pub_date": "2026-12-28T07:03:38Z",
+  "version": "v0.5.1",
+  "notes": "## WorkHub Fin 0.5.1\n\n**Sửa lỗi Lịch Google** (đồng bộ chưa kéo được sự kiện mới từ Google):\n- Kéo sự kiện mới từ Google về đã chạy được. Hai người cùng được mời một cuộc họp thì mỗi người có bản riêng.\n- Chuỗi sự kiện lặp tạo trong WorkHub không còn bị xoá nhầm.\n- Cuộc họp dời ra ngoài khoảng đồng bộ không còn bị xoá bên Google.\n- Khôi phục sự kiện từ thùng rác thì bên Google hiện lại.\n\n**Sửa lỗi khác:** ẩn lại một sự kiện cổ tức đã ẩn (bấm đúp hoặc từ máy khác) không còn báo lỗi.\n\n**Ghi lỗi tự động:** lỗi của app được ghi lại (đã lọc email, khoá, nội dung riêng) để sửa. Người quản trị xem ở menu tài khoản, mục \"Lỗi ứng dụng\".\n\nNên cập nhật trước khi dùng lại đồng bộ Lịch Google.",
+  "pub_date": "2026-12-29T00:34:35Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVhOcXVYdGJoWi9nbEVKL0t6OU5OSGg2MzZ5VjdoNjRvWHVGTFY2QUpDblBGeEVwcjFoMHpTUHZJdnRScktPQkViM3dyaXNQZzMxalVVV0lKU0ZwMmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDQwNDgxCWZpbGU6V29ya0h1Yi1GaW5fMC41LjBfeDY0LXNldHVwLmV4ZQo1bGx3eGtHREgzY3lJMWFNVkFGMEJMK0JvUTV4VWVQeDl1Zm9HY0JGc0Zxb21uM3d5NVNZMit0WWJUQ1g1cW16YVV5dWREVVVISlVLWVNYWktxSjFBQT09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.5.0_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVhXU0t0dHZSM0grNHd2ZG11SEpQVzNObmw2L3RrUUNiUDFGelVUdzhyZHd6YW1kMGYzcWVmYjdCb2xGVU9taUIxOXlzaUxyakQ2d2lUZEhPQ2xEUHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0MTQyCWZpbGU6V29ya0h1Yi1GaW5fMC41LjFfeDY0LXNldHVwLmV4ZQp6VDk0T1FlUVJGSnRjam9EVUl2MlZReXpjeGV1dlFmUE9iVnV1N1UvV1JZUW5ua2JtbUFkcENzRkJHa0xRMlZuK3AwZXc4YnMrSHFPZ3hGSk5uSXdDQT09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.5.1_x64-setup.exe"
     }
   }
 }
