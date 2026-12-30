@@ -1,11 +1,11 @@
 {
-  "version": "v0.12.1",
-  "notes": "## WorkHub Sci 0.12.1\n\n**Sửa lỗi Lịch Google** (đồng bộ chưa kéo được sự kiện mới từ Google):\n- Kéo sự kiện mới từ Google về đã chạy được. Hai người cùng được mời một cuộc họp thì mỗi người có bản riêng.\n- Chuỗi sự kiện lặp tạo trong WorkHub không còn bị xoá nhầm.\n- Cuộc họp dời ra ngoài khoảng đồng bộ không còn bị xoá bên Google.\n- Khôi phục sự kiện từ thùng rác thì bên Google hiện lại.\n\n**Ghi lỗi tự động:** lỗi của app được ghi lại (đã lọc email, khoá, nội dung riêng) để sửa. Người quản trị xem ở menu tài khoản, mục \"Lỗi ứng dụng\".\n\nNên cập nhật trước khi dùng lại đồng bộ Lịch Google.",
-  "pub_date": "2026-12-29T00:35:04Z",
+  "version": "v0.12.2",
+  "notes": "## WorkHub Sci 0.12.2\n\n**Sửa lỗi Lịch**\n- Đồng bộ Google báo xong mà Lịch vẫn trống (hay gặp ở tài khoản quản trị): sự kiện nay đã hiện.\n- Sự kiện cá nhân tạo trong app nay lên được Google.\n- Sự kiện từ Google nằm ở **Lịch Cá Nhân**: vào Lịch, đổi ô \"Phân loại lịch\".\n\n**Bảo mật**\n- Vá các chỗ nội dung do thành viên khác nhập (cảm xúc chat, tên tệp, thẻ thành viên, nhật ký) có thể chạy thành mã.\n- App chặn nạp mã từ nguồn lạ.\n\n**Sao lưu** nay gồm cả trò chuyện, dự án, công việc, mục tiêu và cấu hình. Nên tạo một bản sao lưu mới sau khi cập nhật.",
+  "pub_date": "2026-12-30T23:27:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVRaZDFBT2ZrUytDOHhYRU1WZC94N1AzV3JSTWFLbnYrWnBFaWlEdjJMS3BkdXVnZlBRVVM4bDRYWkI0TU5qOFUwODBmdXBIUXpoY2JIWS9MeWtjb0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTA0MjcxCWZpbGU6V29ya0h1Yi1TY2lfMC4xMi4xX3g2NC1zZXR1cC5leGUKUHpUSXUxdmZlTVhUYTBYUW0yRVo4U3hJam00RGhaUmNqdHB6ODFzL2xoUEVMZDBXeGR5V3IrY2hFbkovSjRUeklTNXJ2Mmw4QVZxM053V1hia3dWQnc9PQo=",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.12.1_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVcxRTVISDB4MjgwOVcxU0J5blRoQlVpaE5va3E2TWYzdnhINHN4SlhGUE9JelBhdCtPZCtBY3JucVdpVi9zYVZVeEhUY1o2OHhaQllyaFNBeXJIendZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyNjIwCWZpbGU6V29ya0h1Yi1TY2lfMC4xMi4yX3g2NC1zZXR1cC5leGUKUy9EUis3UDRlVm9TZjI0ZldrNlFPa0VudXl0T1FMdkhMd1RtMnNKTlplVERORkorRlJQQ2E2VHZzblIwOUpaUkJmY3plN2J2VHQ3UFVNQktrT2UwQ1E9PQo=",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.12.2_x64-setup.exe"
     }
   }
 }
