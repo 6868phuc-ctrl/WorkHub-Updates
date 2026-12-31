@@ -1,11 +1,11 @@
 {
-  "version": "v0.5.2",
-  "notes": "## WorkHub Fin 0.5.2\n\n**Sửa lỗi Lịch**\n- Đồng bộ Google báo xong mà Lịch vẫn trống (hay gặp ở tài khoản quản trị): sự kiện nay đã hiện.\n- Sự kiện cá nhân tạo trong app nay lên được Google.\n- Sự kiện từ Google nằm ở **Lịch Cá Nhân**: vào Lịch, đổi ô \"Phân loại lịch\".\n\n**Bảo mật**\n- Vá các chỗ nội dung do thành viên khác nhập (cảm xúc chat, Bảng Note, tên tệp, thẻ thành viên, nhật ký) có thể chạy thành mã.\n- App chặn nạp mã từ nguồn lạ.\n\n**Sao lưu** nay gồm cả trò chuyện, dự án, công việc, mục tiêu và cấu hình. Nên tạo một bản sao lưu mới sau khi cập nhật.",
-  "pub_date": "2026-12-30T23:27:03Z",
+  "version": "v0.6.0",
+  "notes": "## WorkHub Fin 0.6.0\n\n**Giao diện mới**\n- Phông chữ, bố cục Tổng Quan và Danh Mục được làm lại; màu chủ đạo giữ nguyên, màu lãi và lỗ đậm và dễ đọc hơn.\n- Nút ☰ nay ẩn hẳn thanh bên để phần làm việc rộng hết màn hình. Bấm lại để hiện.\n\n**Không mất dữ liệu**\n- Bấm hai lần hoặc gửi lại sau lỗi mạng không còn tạo bản ghi trùng.\n- Đọc số dư bị lỗi thì app dừng, không coi là 0 rồi ghi đè.\n- Máy chủ lỗi thì app báo rõ và có nút Thử lại, không báo thành công nhầm.\n- Nội dung đã gõ lúc mất mạng mà bị đụng độ sẽ hiện lại, kèm nút Gửi lại.\n\n**Khác**\n- Kỳ có NAV thay đổi bất thường được cảnh báo ở tab Hiệu Suất, factsheet và báo cáo tháng (thường do chưa ghi nạp hoặc rút tiền).\n- Vai Người xem của nhóm Fin chỉ xem, không ghi được sổ sách.\n- Dùng được bằng bàn phím ở mọi chỗ bấm được.",
+  "pub_date": "2026-12-31T09:16:37Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVp2V0paeWc1b00yWm51L2ExVW5RYmRKbXc3SXYzeUg5aU1xWTlROHk1bUxwNlhSSkIwZlo4S2s3YnJJMzRDNnJEYjFvcGM1M2wyeDN4VThaWGFxTXdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUyMDIyCWZpbGU6V29ya0h1Yi1GaW5fMC41LjJfeDY0LXNldHVwLmV4ZQo4cDREeG9xS0JJMHpIcUFDWEV3d3FOdkdwc2pnOGd4UXV2UWNDb1ZXUEEwTUJMNnNCdFZCVXJlUW1ueHdTV2dvWmhLcFRGRUQwWFBsYy9KZ1hsd0xBdz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.5.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVlKb1JKdkcvM1c0UkR4c0h3MDA0WW9WbmJqRk14aDZ2UWVxMkExbEMyNFJSRnB6Q1NiKzRTdnJZZVJueE43SUYveW9kdEtKUEgzNjAxejJzOTdLVUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzA4NTM1CWZpbGU6V29ya0h1Yi1GaW5fMC42LjBfeDY0LXNldHVwLmV4ZQp1dm4yU2l6ZlY4OExIZmFvNXdTaWJ4TmRCNXVvTTNHZHJFa1ZkZDlLRUR6NGc2cTRhQjBtR0l2d3ZEK25Pcm1qNDdGV09TR2x6QnhJTytvUlFlNHhEdz09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/fin/WorkHub-Fin_0.6.0_x64-setup.exe"
     }
   }
 }
