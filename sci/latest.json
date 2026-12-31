@@ -1,11 +1,11 @@
 {
-  "version": "v0.12.3",
-  "notes": "## WorkHub Sci 0.12.3\n\n**Bảo mật (nên cập nhật)**\n- Research Tools: vá lỗi khiến mã giấu trong tệp \"bộ công cụ\" nhập từ máy có thể chạy trong app.\n- Liên kết \"Open\" của công cụ chỉ nhận địa chỉ web (http, https).\n\nBộ công cụ đã nhập từ trước cũng được lọc lại khi mở, không cần làm gì thêm. Nếu bạn từng nhập tệp từ nguồn không rõ, nên đổi mật khẩu sau khi cập nhật.\n\nKhông đổi dữ liệu và không đổi tính năng khác.",
-  "pub_date": "2026-12-31T00:26:55Z",
+  "version": "v0.13.0",
+  "notes": "## WorkHub Science 0.13.0\n\n**Giao diện mới**\n- Phông chữ và trang Tổng Quan được làm lại; màu chủ đạo giữ nguyên, màu đạt và lỗi đậm, dễ đọc hơn.\n- Nút ☰ nay ẩn hẳn thanh bên để phần làm việc rộng hết màn hình. Bấm lại để hiện.\n\n**Không mất dữ liệu**\n- Bấm hai lần hoặc gửi lại sau lỗi mạng không còn tạo bản ghi trùng.\n- Máy chủ lỗi thì app báo rõ và có nút Thử lại, không báo thành công nhầm.\n- Xoá tệp chỉ xoá nội dung khi chắc chắn xoá được.\n- Nội dung đã gõ lúc mất mạng mà bị đụng độ sẽ hiện lại, kèm nút Gửi lại.\n\n**Khác**\n- Vai Người xem của nhóm Khoa học chỉ xem, không sửa hay tải tệp lên.\n- Dùng được bằng bàn phím ở mọi chỗ bấm được.",
+  "pub_date": "2026-12-31T11:36:49Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVJPSmxwZUlkRmhaSWxnOTNqMjIwSjVpZllsalU2RCtMNnNXZ3Y5NlpUZHRwc2N3ZU52THJpZkZqcEUyZ0dDSjMvYXpXSjlwMUVuamlIMk1oRVUyOHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc2NzYzCWZpbGU6V29ya0h1Yi1TY2lfMC4xMi4zX3g2NC1zZXR1cC5leGUKZ0kzZURqLzdndE9EN0ppRzRTdE43NnNSWThKVXdENFpveC9la2dwUWdLemsvaEtWN3ZCM1BLOEhDR1RXMjhxdjB6NVNOa3lYZkVodU5qckdnRHJIQ0E9PQo=",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.12.3_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVRVVFdwY2puK0IrMi9uL2daUU1wbHB1SUNuRG5sdXFsZFRuTktucjl3Q3RTNEdwSmg3NlFLeUlmdHBUL2ZqTGJscCtiVXRRTFU3eHFVbEZwa3R2ZndJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzE2OTQ1CWZpbGU6V29ya0h1Yi1TY2lfMC4xMy4wX3g2NC1zZXR1cC5leGUKb09QTHlJZDBnL05pTWdKYmp6Mk5IQzJYbSs4RWJadVBMYW5tUlJMalYrOTMvQjJ2dXM2RjhLMGxFYTRiUXVKbmpERHp2aTJueU9rZHFuUkw5c3JrQnc9PQo=",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/sci/WorkHub-Sci_0.13.0_x64-setup.exe"
     }
   }
 }
