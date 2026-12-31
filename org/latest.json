@@ -1,11 +1,11 @@
 {
-  "version": "v0.9.2",
-  "notes": "## WorkHub ORG 0.9.2\n\n**Sửa lỗi Lịch**\n- Đồng bộ Google báo xong mà Lịch vẫn trống (hay gặp ở tài khoản quản trị): sự kiện nay đã hiện.\n- Sự kiện cá nhân tạo trong app nay lên được Google.\n- Sự kiện từ Google nằm ở **Lịch Cá Nhân**: vào Lịch, đổi ô \"Phân loại lịch\".\n\n**Bảo mật**\n- Vá các chỗ nội dung do thành viên khác nhập (cảm xúc chat, Lounge, thẻ thành viên, nhật ký) có thể chạy thành mã.\n- App chặn nạp mã từ nguồn lạ.\n\n**Sao lưu** nay gồm cả trò chuyện, dự án, công việc, mục tiêu và cấu hình. Nên tạo một bản sao lưu mới sau khi cập nhật.",
-  "pub_date": "2026-12-30T23:29:08Z",
+  "version": "v0.9.3",
+  "notes": "## WorkHub ORG 0.9.3\n\n**Phân quyền**\n- Quản lý người dùng hiện đúng vai trò đang áp dụng. Thành viên mới chưa được đặt vai nay ghi rõ mức mặc định, ví dụ *Viewer (mặc định người mới)*, thay vì ghi \"Editor\".\n- Người được đặt vai **Người xem** cho nhóm Fin hoặc Science chỉ xem được cả sổ sách và dữ liệu nghiên cứu (máy chủ đã chặn từ trước bản này). Hướng dẫn trong app đã cập nhật.",
+  "pub_date": "2026-12-31T01:32:38Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVh3RVBMTENJTk1GUWxUemY3TUMxSDNaeGZsOVExdm5yNUdub1hIYlFxZFhrRitCVjFpZXI5Q2hsOGYvOUVETkVUQWVuRElzQmVOZjc0SDc5RERQL1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjczMjk2CWZpbGU6V29ya0h1Yi1PUkdfMC45LjJfeDY0LXNldHVwLmV4ZQpQN3ArL3p1R3ZicFF4ekprZ1NGOXZCRHVDUE1GNjBsa0xxMDVua3VmbjJJRWJEQVVZaHlxbFBRTFp5UWZGMHN6YlpHeDR2aXBnN0I1ZXc3NURPZXhDZz09Cg==",
-      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.9.2_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVTYnE0Z3VMMkQ3cVQ5cGVZQ3R5VVlFbGFjbUgyNGE2SjNLdFhId1l6N2FhVzV4bkdQVnJDSmxBRlZJSXhNYkhFOWFzUnhuaWJpdmFUMzg5RDJkWCtLRkh0RzV4T1hPVkFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjgwNzA2CWZpbGU6V29ya0h1Yi1PUkdfMC45LjNfeDY0LXNldHVwLmV4ZQpuUjVuTGoySGV5MVVGd0NUN1cwOHIzR3RoQ3J3YVIrdmd2QzNUaUoxWjkwZlIvY3IwQVZjK1EyQUlQb2ZudXR2ME9SUlQzQUlRdDh3Q25UTUFJb1BBdz09Cg==",
+      "url": "https://github.com/6868phuc-ctrl/WorkHub-Setup/releases/download/org/WorkHub-ORG_0.9.3_x64-setup.exe"
     }
   }
 }
